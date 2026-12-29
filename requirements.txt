@@ -1,0 +1,9 @@
+numpy==1.26.4
+Pillow==11.2.1
+transformers==4.51.3
+safetensors==0.5.3
+timm==0.9.6
+einops>=0.6
+sentencepiece
+lpips==0.1.4
+DISTS-pytorch==0.1
